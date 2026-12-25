@@ -351,6 +351,62 @@ function bucket(p) {
   return p <= 100 ? 0 : p <= 200 ? 1 : p <= 300 ? 2 : 3;
 }
 const PAGE_BUCKETS = ["Semua", "1\u2013100 halaman", "101\u2013200 halaman", "201\u2013300 halaman", "301+ halaman"];
+function fallbackCopyLink(text) {
+  try {
+    const ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "0";
+    ta.style.left = "0";
+    ta.style.width = "1px";
+    ta.style.height = "1px";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.focus();
+    ta.select();
+    try { ta.setSelectionRange(0, text.length); } catch (_e) {}
+    let ok = false;
+    try { ok = document.execCommand("copy"); } catch (_e) { ok = false; }
+    document.body.removeChild(ta);
+    return !!ok;
+  } catch (_e) {
+    return false;
+  }
+}
+function CopyLinkButton({ url, className }) {
+  const [copied, setCopied] = useState(false);
+  const timerRef = useRef(null);
+  useEffect(() => () => {
+    if (timerRef.current) window.clearTimeout(timerRef.current);
+  }, []);
+  const showCopied = () => {
+    setCopied(true);
+    if (timerRef.current) window.clearTimeout(timerRef.current);
+    timerRef.current = window.setTimeout(() => setCopied(false), 2000);
+  };
+  const onCopy = (e) => {
+    if (e) {
+      e.preventDefault();
+      e.stopPropagation();
+    }
+    const text = String(url || "");
+    if (!text) return;
+    const clip = typeof navigator !== "undefined" ? navigator.clipboard : null;
+    if (clip && typeof clip.writeText === "function") {
+      clip.writeText(text).then(() => showCopied()).catch(() => {
+        if (fallbackCopyLink(text)) showCopied();
+      });
+    } else if (fallbackCopyLink(text)) {
+      showCopied();
+    }
+  };
+  return jsxDEV("button", { type: "button", className: className + (copied ? " done" : ""), onClick: onCopy, "aria-label": copied ? "Tautan tersalin" : "Salin tautan 52shuku", title: url, children: copied ? "\u2713 Tersalin" : "Salin Tautan" }, void 0, false, {
+    fileName: "source.canvas.tsx",
+    lineNumber: 1,
+    columnNumber: 1
+  }, this);
+}
 function Card({ b, ix, rank, pct, base, onPick }) {
   const shared = base ? b.tags.filter((t) => base.tags.includes(t)) : [];
   const sameAuthor = !!base && !!b.a && b.a === base.a;
@@ -466,6 +522,11 @@ function Card({ b, ix, rank, pct, base, onPick }) {
         fileName: "source.canvas.tsx",
         lineNumber: 196,
         columnNumber: 9
+      }, this),
+      jsxDEV(CopyLinkButton, { url: SITE + b.u + ".html", className: "sm-copy" }, void 0, false, {
+        fileName: "source.canvas.tsx",
+        lineNumber: 196,
+        columnNumber: 10
       }, this),
       base ? /* @__PURE__ */ jsxDEV("button", { type: "button", className: "sm-again", onClick: () => onPick(b.i), children: "Cari yang mirip ini" }, void 0, false, {
         fileName: "source.canvas.tsx",
@@ -940,7 +1001,9 @@ const CSS = [
   ".bk-credit{border:2px solid #bfe9e4;border-radius:18px;background:#ffffff;padding:10px 12px;font-size:13px;font-weight:800;text-align:center}",
   ".bk-credit a{color:" + TEAL_D + "}",
   ".bk-note{font-weight:500;font-size:11.5px;color:#5b7371;margin-top:3px}",
-  "@media (min-width: 760px){.sm-list{grid-template-columns:1fr 1fr}.sm-root{padding:16px}.bk-title{font-size:36px}}"
+  "@media (min-width: 760px){.sm-list{grid-template-columns:1fr 1fr}.sm-root{padding:16px}.bk-title{font-size:36px}}",
+  ".sm-copy{display:inline-block;text-align:center;padding:8px 14px;border-radius:12px;border:2px solid " + CORAL + ";background:#ffffff;color:" + CORAL_D + ";font-size:13.5px;font-weight:900;font-family:inherit;cursor:pointer;box-sizing:border-box;line-height:1.2}",
+  ".sm-copy.done{border-color:" + TEAL + ";background:#e7f7f5;color:" + TEAL_D + "}",
 ].join("");
 globalThis.__canvasUserModule = { default: source_canvas_default };
 

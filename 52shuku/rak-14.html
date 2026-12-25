@@ -393,6 +393,62 @@ function ShelfNav() {
     columnNumber: 5
   }, this);
 }
+function fallbackCopyLink(text) {
+  try {
+    const ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "0";
+    ta.style.left = "0";
+    ta.style.width = "1px";
+    ta.style.height = "1px";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.focus();
+    ta.select();
+    try { ta.setSelectionRange(0, text.length); } catch (_e) {}
+    let ok = false;
+    try { ok = document.execCommand("copy"); } catch (_e) { ok = false; }
+    document.body.removeChild(ta);
+    return !!ok;
+  } catch (_e) {
+    return false;
+  }
+}
+function CopyLinkButton({ url, className }) {
+  const [copied, setCopied] = useState(false);
+  const timerRef = useRef(null);
+  useEffect(() => () => {
+    if (timerRef.current) window.clearTimeout(timerRef.current);
+  }, []);
+  const showCopied = () => {
+    setCopied(true);
+    if (timerRef.current) window.clearTimeout(timerRef.current);
+    timerRef.current = window.setTimeout(() => setCopied(false), 2000);
+  };
+  const onCopy = (e) => {
+    if (e) {
+      e.preventDefault();
+      e.stopPropagation();
+    }
+    const text = String(url || "");
+    if (!text) return;
+    const clip = typeof navigator !== "undefined" ? navigator.clipboard : null;
+    if (clip && typeof clip.writeText === "function") {
+      clip.writeText(text).then(() => showCopied()).catch(() => {
+        if (fallbackCopyLink(text)) showCopied();
+      });
+    } else if (fallbackCopyLink(text)) {
+      showCopied();
+    }
+  };
+  return jsxDEV("button", { type: "button", className: className + (copied ? " done" : ""), onClick: onCopy, "aria-label": copied ? "Tautan tersalin" : "Salin tautan 52shuku", title: url, children: copied ? "\u2713 Tersalin" : "Salin Tautan" }, void 0, false, {
+    fileName: "source.canvas.tsx",
+    lineNumber: 1,
+    columnNumber: 1
+  }, this);
+}
 function Detail({ b, onClose, dref }) {
   useEffect(() => {
     const f = (e) => {
@@ -559,10 +615,21 @@ function Detail({ b, onClose, dref }) {
       lineNumber: 153,
       columnNumber: 9
     }, this) : null,
-    /* @__PURE__ */ jsxDEV("a", { className: "bk-open", href: b.url, target: "_blank", rel: "noopener noreferrer", children: "Buka di 52shuku \u2197" }, void 0, false, {
+    jsxDEV("div", { className: "bk-openrow", children: [
+      /* @__PURE__ */ jsxDEV("a", { className: "bk-open", href: b.url, target: "_blank", rel: "noopener noreferrer", children: "Buka di 52shuku \u2197" }, void 0, false, {
+        fileName: "source.canvas.tsx",
+        lineNumber: 155,
+        columnNumber: 7
+      }, this),
+      jsxDEV(CopyLinkButton, { url: b.url, className: "bk-copy" }, void 0, false, {
+        fileName: "source.canvas.tsx",
+        lineNumber: 155,
+        columnNumber: 8
+      }, this)
+    ] }, void 0, true, {
       fileName: "source.canvas.tsx",
       lineNumber: 155,
-      columnNumber: 7
+      columnNumber: 6
     }, this),
     /* @__PURE__ */ jsxDEV("button", { type: "button", className: "bk-close bk-close2", onClick: onClose, "aria-label": "Tutup detail", children: "\u2715 Tutup" }, void 0, false, {
       fileName: "source.canvas.tsx",
@@ -1081,7 +1148,11 @@ const CSS = [
   ".bk-note{font-weight:500;font-size:11.5px;color:#5b7371;margin-top:3px}",
   "@media (min-width: 600px){.bk-shelf{grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:22px 14px}.bk-detail{max-width:760px;justify-self:center}.bk-dtop{grid-template-columns:160px 1fr}}",
   "@media (min-width: 760px){.bk-toc{grid-template-columns:1fr 1fr}.bk-root{padding:16px}.bk-title{font-size:36px}}",
-  "@media (max-width: 360px){.bk-shelf{grid-template-columns:repeat(2,1fr)}.bk-dtop{grid-template-columns:100px 1fr}}"
+  "@media (max-width: 360px){.bk-shelf{grid-template-columns:repeat(2,1fr)}.bk-dtop{grid-template-columns:100px 1fr}}",
+  ".bk-openrow{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch}",
+  ".bk-openrow .bk-open{flex:1 1 120px;min-width:0;box-sizing:border-box}",
+  ".bk-copy{flex:1 1 110px;min-width:0;display:block;text-align:center;padding:12px 14px;border-radius:14px;border:2px solid " + CORAL + ";background:#ffffff;color:" + CORAL_D + ";font-size:15px;font-weight:900;font-family:inherit;cursor:pointer;box-sizing:border-box;line-height:1.2}",
+  ".bk-copy.done{border-color:" + TEAL + ";background:#e7f7f5;color:" + TEAL_D + "}",
 ].join("");
 function App() {
   return /* @__PURE__ */ jsxDEV(Page, { title: TITLE, summary: SUMMARY, width: "wide", children: [
