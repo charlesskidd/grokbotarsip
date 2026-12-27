@@ -1,0 +1,38 @@
+DAFTAR ISI - arsip-offline-bagian-25.zip
+
+01. Daftar Pustaka
+    index.html
+02. Daftar Arsip Saya
+    indeks/daftar-arsip-saya.html
+03. Buku Populer · Beranda
+    buku-populer/beranda.html
+04. Buku Populer · Trading & Investasi
+    buku-populer/trading-investasi.html
+05. Buku Populer · Bisnis & Keuangan Pribadi
+    buku-populer/bisnis-keuangan-pribadi.html
+06. Buku Populer · Psikologi & Pengembangan Diri
+    buku-populer/psikologi-pengembangan-diri.html
+07. Buku Populer · Sejarah
+    buku-populer/sejarah.html
+08. Buku Populer · Sains
+    buku-populer/sains.html
+09. Buku Populer · Fiksi Klasik
+    buku-populer/fiksi-klasik.html
+10. f15library · Investasi & Trading — Beranda
+    f15library/beranda.html
+11. f15library · Investasi & Trading — Investasi & Saham
+    f15library/investasi-saham.html
+12. f15library · Investasi & Trading — Trading
+    f15library/trading.html
+13. f15library · Investasi & Trading — Makro Ekonomi
+    f15library/makro-ekonomi.html
+14. f15library · Investasi & Trading — Keuangan Pribadi & Bisnis
+    f15library/keuangan-pribadi-bisnis.html
+15. Rak Visual Novel Yuri Jepang · VNDB
+    vndb/beranda.html
+16. Rak Visual Novel Yuri Jepang · VNDB · Rak VN 01
+    vndb/rak-vn-01.html
+17. Rak Visual Novel Yuri Jepang · VNDB · Rak VN 02
+    vndb/rak-vn-02.html
+18. Rak Visual Novel Yuri Jepang · VNDB · Rak VN 03
+    vndb/rak-vn-03.html

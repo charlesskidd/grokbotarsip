@@ -1,0 +1,52 @@
+CADANGAN OFFLINE - ARSIP HALAMAN
+================================
+
+Bagian lanjutan dari cadangan offline sebelumnya (bagian 1-22).
+Ini bagian 25 dari rangkaian cadangan.
+
+Isi folder ini adalah salinan halaman yang belum ada di 22 zip sebelumnya,
+ditambah versi terbaru indeks dan beranda yang sudah berubah.
+File HTML bisa dibuka tanpa internet.
+
+Cara membuka di HP Android
+1. Ekstrak (unzip) file zip ini. Kalau zip-nya terbagi beberapa bagian,
+   ekstrak SEMUA bagian (1-22 dan 23-25) ke folder yang sama.
+2. Buka folder hasil ekstrak "arsip-offline".
+3. Ketuk file "index.html" (Daftar Pustaka). Pilih Chrome untuk membukanya.
+4. Dari Daftar Pustaka, ketuk halaman mana pun. Tautan antar halaman sudah
+   mengarah ke file lokal, termasuk halaman dari bagian 1-22.
+   Tautan ke situs luar (AO3, 52shuku, Google Drive, Dynasty, X, dll.) tetap butuh internet.
+
+Catatan
+- Jangan memindahkan atau mengganti nama file/folder di dalamnya.
+- Gambar sampul sudah tertanam di dalam file HTML.
+- index.html dan indeks/daftar-arsip-saya.html di bagian 23-25 adalah versi terbaru.
+  Kalau ditanya menimpa file lama, pilih timpa.
+
+Dibuat: 2026-12-25 WIB
+Halaman di bagian ini: 18
+
+Isi bagian ini:
+  index.html  |  Daftar Pustaka
+  indeks/daftar-arsip-saya.html  |  Daftar Arsip Saya
+  buku-populer/beranda.html  |  Buku Populer · Beranda
+  buku-populer/trading-investasi.html  |  Buku Populer · Trading & Investasi
+  buku-populer/bisnis-keuangan-pribadi.html  |  Buku Populer · Bisnis & Keuangan Pribadi
+  buku-populer/psikologi-pengembangan-diri.html  |  Buku Populer · Psikologi & Pengembangan Diri
+  buku-populer/sejarah.html  |  Buku Populer · Sejarah
+  buku-populer/sains.html  |  Buku Populer · Sains
+  buku-populer/fiksi-klasik.html  |  Buku Populer · Fiksi Klasik
+  f15library/beranda.html  |  f15library · Investasi & Trading — Beranda
+  f15library/investasi-saham.html  |  f15library · Investasi & Trading — Investasi & Saham
+  f15library/trading.html  |  f15library · Investasi & Trading — Trading
+  f15library/makro-ekonomi.html  |  f15library · Investasi & Trading — Makro Ekonomi
+  f15library/keuangan-pribadi-bisnis.html  |  f15library · Investasi & Trading — Keuangan Pribadi & Bisnis
+  vndb/beranda.html  |  Rak Visual Novel Yuri Jepang · VNDB
+  vndb/rak-vn-01.html  |  Rak Visual Novel Yuri Jepang · VNDB · Rak VN 01
+  vndb/rak-vn-02.html  |  Rak Visual Novel Yuri Jepang · VNDB · Rak VN 02
+  vndb/rak-vn-03.html  |  Rak Visual Novel Yuri Jepang · VNDB · Rak VN 03
+
+Bagian lanjutan:
+  arsip-offline-bagian-23.zip: indeks terbaru, Dynasty Scans (beranda, Rak 01-10, Season 1-2), sampul Lyy, beranda Mangago, Daftar Isi JWQS
+  arsip-offline-bagian-24.zip: Dynasty Rak 11-18, sampul xinzoruo, Baihe Populer, Cari Novel Mirip, rak fanfic publik
+  arsip-offline-bagian-25.zip: Buku Populer, f15library, Visual Novel VNDB
