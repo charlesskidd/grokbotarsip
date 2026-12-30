@@ -312,12 +312,12 @@ const SORTS = ["Kudos terbanyak", "Chapter terbanyak", "Kata terbanyak", "Terbar
 const PALETTE = [
   { bg: "#123a7a", fg: "#ffffff", spine: "#0a2450", accent: "#ffc2d8" },
   { bg: "#1f5fbf", fg: "#ffffff", spine: "#16468f", accent: "#ffd9e6" },
-  { bg: "#5b8fe0", fg: "#0b2350", spine: "#3f72c4", accent: "#ffffff" },
-  { bg: "#c2255c", fg: "#ffffff", spine: "#931a45", accent: "#d6e4fb" },
-  { bg: "#e5467f", fg: "#ffffff", spine: "#c02f64", accent: "#ffffff" },
-  { bg: "#f7a1c0", fg: "#6b1236", spine: "#e57ba2", accent: "#ffffff" },
+  { bg: "#6395e2", fg: "#171717", spine: "#3e71c2", accent: "#ffffff" },
+  { bg: "#be245a", fg: "#ffffff", spine: "#931a45", accent: "#d6e4fb" },
+  { bg: "#ea6796", fg: "#171717", spine: "#c02f64", accent: "#ffffff" },
+  { bg: "#f7a1c0", fg: "#6b1236", spine: "#a75a76", accent: "#ffffff" },
   { bg: "#2b4c8c", fg: "#ffffff", spine: "#1c3566", accent: "#ffc2d8" },
-  { bg: "#d6336c", fg: "#ffffff", spine: "#a8234f", accent: "#d6e4fb" },
+  { bg: "#ba2c5e", fg: "#ffffff", spine: "#a8234f", accent: "#d6e4fb" },
   { bg: "#173f8a", fg: "#ffffff", spine: "#0e2a60", accent: "#ffe1ec" }
 ];
 function hash(s) {
@@ -1097,7 +1097,7 @@ function Popular() {
       const on = sel === i;
       return /* @__PURE__ */ jsxDEV("div", { className: "bk-popitem" + (on ? " on" : ""), children: [
         /* @__PURE__ */ jsxDEV("div", { className: "bk-poprow", children: [
-          /* @__PURE__ */ jsxDEV("span", { className: "bk-rank" + (i < 3 ? " top" + (i + 1) : ""), style: i < 3 ? void 0 : { background: PALETTE[b.c].bg }, children: i + 1 }, void 0, false, {
+          /* @__PURE__ */ jsxDEV("span", { className: "bk-rank" + (i < 3 ? " top" + (i + 1) : ""), style: i < 3 ? void 0 : { background: PALETTE[b.c].bg, color: PALETTE[b.c].fg }, children: i + 1 }, void 0, false, {
             fileName: "source.canvas.tsx",
             lineNumber: 354,
             columnNumber: 17
@@ -1414,10 +1414,10 @@ const CSS = [
   ".bk-spine{position:absolute;left:0;top:0;bottom:0;width:9px;box-shadow:inset -2px 0 0 rgba(255,255,255,0.22),inset 2px 0 0 rgba(0,0,0,0.12)}",
   ".bk-shine{position:absolute;right:-30%;top:-20%;width:70%;height:60%;border-radius:50%;background:rgba(255,255,255,0.10);pointer-events:none}",
   ".bk-ct{position:relative;font-family:" + DISPLAY + ";font-weight:900;line-height:1.18;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden;text-shadow:0 1px 1px rgba(0,0,0,0.12)}",
-  ".bk-ca{position:absolute;left:16px;right:8px;bottom:7px;font-size:10px;font-weight:700;opacity:0.92;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-top:1.5px solid;padding-top:3px}",
-  ".bk-cg{position:absolute;right:6px;top:6px;font-size:9px;font-weight:800;border-radius:999px;padding:1px 6px;max-width:80%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}",
+  ".bk-ca{position:absolute;left:16px;right:8px;bottom:7px;font-size:10px;font-weight:700;opacity:0.92;white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere;border-top:1.5px solid;padding-top:3px}",
+  ".bk-cg{position:absolute;right:6px;top:6px;font-size:11px;font-weight:800;border-radius:999px;padding:1px 6px;max-width:80%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}",
   ".bk-ti{font-size:12.5px;font-weight:800;line-height:1.25;margin-top:4px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}",
-  ".bk-tz{font-size:11px;color:#5b6585;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}",
+  ".bk-tz{font-size:11px;color:#5b6585;line-height:1.25;white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere}",
   ".bk-foot{display:flex;justify-content:space-between;gap:4px;flex-wrap:wrap;font-size:11px;font-weight:800;color:" + BLUE_D + "}",
   ".bk-like{color:" + PINK_D + "}",
   ".bk-sentinel{text-align:center;font-size:12.5px;font-weight:800;color:#5b6585;padding:6px 0 2px;min-height:20px}",

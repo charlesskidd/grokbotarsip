@@ -187,14 +187,14 @@ const MONTHS = ["Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Agu", "Sep", "
 const STATUS = ["Tamat", "Tamat + cerita sampingan", "Cerita sampingan", "Masih berlanjut", "Tidak diketahui"];
 const PALETTE = [
   { bg: "#0b6f6a", fg: "#ffffff", spine: "#074f4b", accent: "#ffd2ca" },
-  { bg: "#0f9d94", fg: "#ffffff", spine: "#0b6f6a", accent: "#ffe9e4" },
-  { bg: "#5cc8bf", fg: "#0a3f3c", spine: "#3aa79f", accent: "#ffffff" },
-  { bg: "#e2554a", fg: "#ffffff", spine: "#b33d34", accent: "#d9f5f1" },
-  { bg: "#ff7a6b", fg: "#ffffff", spine: "#e2554a", accent: "#ffffff" },
-  { bg: "#ffa99d", fg: "#6e241d", spine: "#f08a7d", accent: "#ffffff" },
-  { bg: "#14857e", fg: "#ffffff", spine: "#0b5f5a", accent: "#ffd2ca" },
-  { bg: "#f26a5c", fg: "#ffffff", spine: "#cf4f43", accent: "#d9f5f1" },
-  { bg: "#0d7d77", fg: "#ffffff", spine: "#085550", accent: "#ffe9e4" }
+  { bg: "#20a49b", fg: "#171717", spine: "#0b6f6a", accent: "#ffe9e4" },
+  { bg: "#5cc8bf", fg: "#0a3f3c", spine: "#2c7d77", accent: "#ffffff" },
+  { bg: "#e77067", fg: "#171717", spine: "#b33d34", accent: "#d9f5f1" },
+  { bg: "#ff7a6b", fg: "#171717", spine: "#c24940", accent: "#ffffff" },
+  { bg: "#ffa99d", fg: "#6e241d", spine: "#a35e55", accent: "#ffffff" },
+  { bg: "#4aa19c", fg: "#171717", spine: "#0b5f5a", accent: "#ffd2ca" },
+  { bg: "#f26a5c", fg: "#171717", spine: "#b2443a", accent: "#d9f5f1" },
+  { bg: "#0c706b", fg: "#ffffff", spine: "#085550", accent: "#ffe9e4" }
 ];
 function hash(s) {
   let h = 2166136261;
@@ -1059,9 +1059,9 @@ const CSS = [
   ".bk-shine{position:absolute;right:-30%;top:-20%;width:70%;height:60%;border-radius:50%;background:rgba(255,255,255,0.10);pointer-events:none}",
   ".bk-ct{position:relative;font-family:" + DISPLAY + ";font-weight:900;line-height:1.18;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden;text-shadow:0 1px 1px rgba(0,0,0,0.12)}",
   ".bk-ca{position:absolute;left:16px;right:8px;bottom:7px;font-size:10px;font-weight:700;opacity:0.92;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-top:1.5px solid;padding-top:3px}",
-  ".bk-cg{position:absolute;right:6px;top:6px;font-size:9px;font-weight:800;border-radius:999px;padding:1px 6px;max-width:80%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}",
+  ".bk-cg{position:absolute;right:6px;top:6px;font-size:11px;font-weight:800;border-radius:999px;padding:1px 6px;max-width:80%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}",
   ".bk-ti{font-size:12.5px;font-weight:800;line-height:1.25;margin-top:4px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}",
-  ".bk-tz{font-size:11px;color:#5b7371;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}",
+  ".bk-tz{font-size:11px;color:#5b7371;line-height:1.25;white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere}",
   ".bk-foot{display:flex;justify-content:space-between;gap:4px;flex-wrap:wrap;font-size:11px;font-weight:800;color:" + TEAL_D + "}",
   ".bk-like{color:" + CORAL_D + "}",
   ".bk-sentinel{text-align:center;font-size:12.5px;font-weight:800;color:#5b7371;padding:6px 0 2px;min-height:20px}",

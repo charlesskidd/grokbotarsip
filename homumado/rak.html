@@ -203,13 +203,13 @@ const SORTS = ["Favorit terbanyak", "Follow terbanyak", "Chapter terbanyak", "Ka
 const PALETTE = [
   { bg: "#2e1a47", fg: "#ffffff", spine: "#1b0f2b", accent: "#f9bcd8" },
   { bg: "#5b3a8e", fg: "#ffffff", spine: "#412869", accent: "#fbd3e6" },
-  { bg: "#8a6bb8", fg: "#ffffff", spine: "#6a4d97", accent: "#ffffff" },
+  { bg: "#a189c6", fg: "#171717", spine: "#6a4d97", accent: "#ffffff" },
   { bg: "#1f1a24", fg: "#ffffff", spine: "#0f0c13", accent: "#f4a3c9" },
-  { bg: "#c22f74", fg: "#ffffff", spine: "#8f2056", accent: "#e6d8f7" },
-  { bg: "#ec5a9c", fg: "#ffffff", spine: "#c93f80", accent: "#ffffff" },
-  { bg: "#f7a8cc", fg: "#5e1440", spine: "#e583af", accent: "#ffffff" },
+  { bg: "#b62c6d", fg: "#ffffff", spine: "#8f2056", accent: "#e6d8f7" },
+  { bg: "#ed61a0", fg: "#171717", spine: "#c53e7d", accent: "#ffffff" },
+  { bg: "#f7a8cc", fg: "#5e1440", spine: "#a05c7a", accent: "#ffffff" },
   { bg: "#3d2a5c", fg: "#ffffff", spine: "#281a40", accent: "#f9bcd8" },
-  { bg: "#d6336c", fg: "#ffffff", spine: "#a8234f", accent: "#e6d8f7" }
+  { bg: "#ba2c5e", fg: "#ffffff", spine: "#a8234f", accent: "#e6d8f7" }
 ];
 function hash(s) {
   let h = 2166136261;
@@ -1415,9 +1415,9 @@ const CSS = [
   ".bk-shine{position:absolute;right:-30%;top:-20%;width:70%;height:60%;border-radius:50%;background:rgba(255,255,255,0.10);pointer-events:none}",
   ".bk-ct{position:relative;font-family:" + DISPLAY + ";font-weight:900;line-height:1.18;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden;text-shadow:0 1px 1px rgba(0,0,0,0.12)}",
   ".bk-ca{position:absolute;left:16px;right:8px;bottom:7px;font-size:10px;font-weight:700;opacity:0.92;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-top:1.5px solid;padding-top:3px}",
-  ".bk-cg{position:absolute;right:6px;top:6px;font-size:9px;font-weight:800;border-radius:999px;padding:1px 6px;max-width:80%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}",
+  ".bk-cg{position:absolute;right:6px;top:6px;font-size:11px;font-weight:800;border-radius:999px;padding:1px 6px;max-width:80%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}",
   ".bk-ti{font-size:12.5px;font-weight:800;line-height:1.25;margin-top:4px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}",
-  ".bk-tz{font-size:11px;color:#5b6585;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}",
+  ".bk-tz{font-size:11px;color:#5b6585;line-height:1.25;white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere}",
   ".bk-foot{display:flex;justify-content:space-between;gap:4px;flex-wrap:wrap;font-size:11px;font-weight:800;color:" + BLUE_D + "}",
   ".bk-like{color:" + PINK_D + "}",
   ".bk-sentinel{text-align:center;font-size:12.5px;font-weight:800;color:#5b6585;padding:6px 0 2px;min-height:20px}",

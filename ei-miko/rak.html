@@ -220,12 +220,12 @@ const SORTS = ["Kudos terbanyak", "Chapter terbanyak", "Kata terbanyak", "Terbar
 const PALETTE = [
   { bg: "#3f2670", fg: "#ffffff", spine: "#2a184c", accent: "#f7c1d6" },
   { bg: "#6d4bb3", fg: "#ffffff", spine: "#51348a", accent: "#ffd9e8" },
-  { bg: "#a98be0", fg: "#2a184c", spine: "#8666c4", accent: "#ffffff" },
-  { bg: "#b23d72", fg: "#ffffff", spine: "#862a55", accent: "#e6dcf7" },
-  { bg: "#e36a9c", fg: "#ffffff", spine: "#c24d80", accent: "#ffffff" },
-  { bg: "#f5b3cf", fg: "#6b1d45", spine: "#e08bb0", accent: "#ffffff" },
+  { bg: "#ac90e1", fg: "#2a184c", spine: "#7f61ba", accent: "#ffffff" },
+  { bg: "#ab3b6d", fg: "#ffffff", spine: "#862a55", accent: "#e6dcf7" },
+  { bg: "#e36a9c", fg: "#171717", spine: "#ba4a7b", accent: "#ffffff" },
+  { bg: "#f5b3cf", fg: "#6b1d45", spine: "#9b6079", accent: "#ffffff" },
   { bg: "#52358f", fg: "#ffffff", spine: "#3a2468", accent: "#f7c1d6" },
-  { bg: "#c94f86", fg: "#ffffff", spine: "#9c3766", accent: "#e6dcf7" },
+  { bg: "#d4749f", fg: "#171717", spine: "#9c3766", accent: "#e6dcf7" },
   { bg: "#452a78", fg: "#ffffff", spine: "#2e1b54", accent: "#ffe3ef" }
 ];
 function hash(s) {
@@ -1324,9 +1324,9 @@ const CSS = [
   ".bk-shine{position:absolute;right:-30%;top:-20%;width:70%;height:60%;border-radius:50%;background:rgba(255,255,255,0.10);pointer-events:none}",
   ".bk-ct{position:relative;font-family:" + DISPLAY + ";font-weight:900;line-height:1.18;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden;text-shadow:0 1px 1px rgba(0,0,0,0.12)}",
   ".bk-ca{position:absolute;left:16px;right:8px;bottom:7px;font-size:10px;font-weight:700;opacity:0.92;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-top:1.5px solid;padding-top:3px}",
-  ".bk-cg{position:absolute;right:6px;top:6px;font-size:9px;font-weight:800;border-radius:999px;padding:1px 6px;max-width:80%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}",
+  ".bk-cg{position:absolute;right:6px;top:6px;font-size:11px;font-weight:800;border-radius:999px;padding:1px 6px;max-width:80%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}",
   ".bk-ti{font-size:12.5px;font-weight:800;line-height:1.25;margin-top:4px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}",
-  ".bk-tz{font-size:11px;color:#5b6585;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}",
+  ".bk-tz{font-size:11px;color:#5b6585;line-height:1.25;white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere}",
   ".bk-foot{display:flex;justify-content:space-between;gap:4px;flex-wrap:wrap;font-size:11px;font-weight:800;color:" + BLUE_D + "}",
   ".bk-like{color:" + PINK_D + "}",
   ".bk-sentinel{text-align:center;font-size:12.5px;font-weight:800;color:#5b6585;padding:6px 0 2px;min-height:20px}",
